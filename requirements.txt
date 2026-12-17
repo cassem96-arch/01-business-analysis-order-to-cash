@@ -1,0 +1,8 @@
+# Pinned to the versions that produced outputs/metrics.json.
+# scikit-learn was listed in the starter file and is not used.
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+scipy==1.18.1
+duckdb==2.0.1
+pytest==9.2.0

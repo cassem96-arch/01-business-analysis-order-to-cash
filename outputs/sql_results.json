@@ -1,0 +1,360 @@
+{
+  "sla_by_channel": [
+    {
+      "channel": "partner",
+      "cases": 2386,
+      "breaches": 1226.0,
+      "breach_rate": 0.5138306789606035,
+      "median_hours": 244.475,
+      "p90_hours": 425.47
+    },
+    {
+      "channel": "direct",
+      "cases": 3654,
+      "breaches": 695.0,
+      "breach_rate": 0.19020251778872468,
+      "median_hours": 163.625,
+      "p90_hours": 287.826
+    },
+    {
+      "channel": "ecommerce",
+      "cases": 1960,
+      "breaches": 90.0,
+      "breach_rate": 0.04591836734693878,
+      "median_hours": 115.28,
+      "p90_hours": 201.77900000000002
+    }
+  ],
+  "sla_by_region": [
+    {
+      "region": "APAC",
+      "cases": 1198,
+      "breaches": 430.0,
+      "breach_rate": 0.3589315525876461,
+      "median_hours": 196.42000000000002,
+      "p90_hours": 373.842
+    },
+    {
+      "region": "LATAM",
+      "cases": 785,
+      "breaches": 250.0,
+      "breach_rate": 0.3184713375796178,
+      "median_hours": 187.61,
+      "p90_hours": 365.208
+    },
+    {
+      "region": "EMEA",
+      "cases": 2084,
+      "breaches": 541.0,
+      "breach_rate": 0.2595969289827255,
+      "median_hours": 171.985,
+      "p90_hours": 346.523
+    },
+    {
+      "region": "NAM",
+      "cases": 3933,
+      "breaches": 790.0,
+      "breach_rate": 0.20086448004068141,
+      "median_hours": 153.93,
+      "p90_hours": 306.9960000000001
+    }
+  ],
+  "sla_by_channel_region": [
+    {
+      "channel": "partner",
+      "region": "APAC",
+      "cases": 357,
+      "breaches": 243.0,
+      "breach_rate": 0.680672268907563,
+      "p90_hours": 468.4400000000003
+    },
+    {
+      "channel": "partner",
+      "region": "LATAM",
+      "cases": 243,
+      "breaches": 146.0,
+      "breach_rate": 0.6008230452674898,
+      "p90_hours": 462.87800000000004
+    },
+    {
+      "channel": "partner",
+      "region": "EMEA",
+      "cases": 598,
+      "breaches": 318.0,
+      "breach_rate": 0.5317725752508361,
+      "p90_hours": 453.1660000000003
+    },
+    {
+      "channel": "partner",
+      "region": "NAM",
+      "cases": 1188,
+      "breaches": 519.0,
+      "breach_rate": 0.43686868686868685,
+      "p90_hours": 379.64099999999996
+    },
+    {
+      "channel": "direct",
+      "region": "APAC",
+      "cases": 546,
+      "breaches": 155.0,
+      "breach_rate": 0.2838827838827839,
+      "p90_hours": 335.53499999999997
+    },
+    {
+      "channel": "direct",
+      "region": "LATAM",
+      "cases": 355,
+      "breaches": 92.0,
+      "breach_rate": 0.2591549295774648,
+      "p90_hours": 317.282
+    },
+    {
+      "channel": "direct",
+      "region": "EMEA",
+      "cases": 959,
+      "breaches": 209.0,
+      "breach_rate": 0.21793534932221065,
+      "p90_hours": 295.596
+    },
+    {
+      "channel": "direct",
+      "region": "NAM",
+      "cases": 1794,
+      "breaches": 239.0,
+      "breach_rate": 0.13322185061315497,
+      "p90_hours": 264.838
+    },
+    {
+      "channel": "ecommerce",
+      "region": "APAC",
+      "cases": 295,
+      "breaches": 32.0,
+      "breach_rate": 0.10847457627118644,
+      "p90_hours": 241.708
+    },
+    {
+      "channel": "ecommerce",
+      "region": "LATAM",
+      "cases": 187,
+      "breaches": 12.0,
+      "breach_rate": 0.06417112299465241,
+      "p90_hours": 215.012
+    },
+    {
+      "channel": "ecommerce",
+      "region": "NAM",
+      "cases": 951,
+      "breaches": 32.0,
+      "breach_rate": 0.033648790746582544,
+      "p90_hours": 181.29
+    },
+    {
+      "channel": "ecommerce",
+      "region": "EMEA",
+      "cases": 527,
+      "breaches": 14.0,
+      "breach_rate": 0.026565464895635674,
+      "p90_hours": 196.23
+    }
+  ],
+  "activity_hours": [
+    {
+      "stage": "payment",
+      "events": 8000,
+      "mean_hours": 101.8181024999998,
+      "median_hours": 79.175,
+      "total_hours": 814544.8199999983
+    },
+    {
+      "stage": "fulfilment",
+      "events": 8000,
+      "mean_hours": 42.18123875000009,
+      "median_hours": 32.55,
+      "total_hours": 337449.91000000073
+    },
+    {
+      "stage": "credit_check",
+      "events": 8000,
+      "mean_hours": 19.70062999999995,
+      "median_hours": 15.395,
+      "total_hours": 157605.0399999996
+    },
+    {
+      "stage": "invoice",
+      "events": 8000,
+      "mean_hours": 11.331750000000014,
+      "median_hours": 8.84,
+      "total_hours": 90654.00000000012
+    },
+    {
+      "stage": "credit_check_rework",
+      "events": 1568,
+      "mean_hours": 11.249815051020414,
+      "median_hours": 9.35,
+      "total_hours": 17639.71000000001
+    },
+    {
+      "stage": "quote",
+      "events": 8000,
+      "mean_hours": 8.406762499999997,
+      "median_hours": 6.525,
+      "total_hours": 67254.09999999998
+    },
+    {
+      "stage": "invoice_rework",
+      "events": 1199,
+      "mean_hours": 6.296113427856547,
+      "median_hours": 5.23,
+      "total_hours": 7549.039999999999
+    },
+    {
+      "stage": "order_entry",
+      "events": 8000,
+      "mean_hours": 5.6223312499999905,
+      "median_hours": 4.42,
+      "total_hours": 44978.64999999992
+    }
+  ],
+  "parent_stage_hours": [
+    {
+      "parent_stage": "payment",
+      "events": 8000,
+      "total_hours": 814544.8199999983,
+      "mean_event_hours": 101.8181024999998
+    },
+    {
+      "parent_stage": "fulfilment",
+      "events": 8000,
+      "total_hours": 337449.91000000073,
+      "mean_event_hours": 42.18123875000009
+    },
+    {
+      "parent_stage": "credit_check",
+      "events": 9568,
+      "total_hours": 175244.75000000017,
+      "mean_event_hours": 18.31571383779266
+    },
+    {
+      "parent_stage": "invoice",
+      "events": 9199,
+      "total_hours": 98203.04000000005,
+      "mean_event_hours": 10.67540384824438
+    },
+    {
+      "parent_stage": "quote",
+      "events": 8000,
+      "total_hours": 67254.09999999998,
+      "mean_event_hours": 8.406762499999997
+    },
+    {
+      "parent_stage": "order_entry",
+      "events": 8000,
+      "total_hours": 44978.64999999992,
+      "mean_event_hours": 5.6223312499999905
+    }
+  ],
+  "parent_stage_cost": [
+    {
+      "parent_stage": "fulfilment",
+      "touches": 8000,
+      "touch_cost": 336000.0
+    },
+    {
+      "parent_stage": "credit_check",
+      "touches": 9568,
+      "touch_cost": 248768.0
+    },
+    {
+      "parent_stage": "invoice",
+      "touches": 9199,
+      "touch_cost": 147184.0
+    },
+    {
+      "parent_stage": "quote",
+      "touches": 8000,
+      "touch_cost": 144000.0
+    },
+    {
+      "parent_stage": "order_entry",
+      "touches": 8000,
+      "touch_cost": 112000.0
+    },
+    {
+      "parent_stage": "payment",
+      "touches": 8000,
+      "touch_cost": 96000.0
+    }
+  ],
+  "top_variants": [
+    {
+      "variant": "quote>credit_check>order_entry>fulfilment>invoice>payment",
+      "cases": 5895,
+      "share": 0.736875,
+      "mean_hours": 185.85513486005118,
+      "breach_rate": 0.23189143341815097
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>payment",
+      "cases": 914,
+      "share": 0.11425,
+      "mean_hours": 202.2234792122536,
+      "breach_rate": 0.2789934354485777
+    },
+    {
+      "variant": "quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>payment",
+      "cases": 692,
+      "share": 0.0865,
+      "mean_hours": 200.5446965317918,
+      "breach_rate": 0.2745664739884393
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>payment",
+      "cases": 146,
+      "share": 0.01825,
+      "mean_hours": 222.32061643835615,
+      "breach_rate": 0.3698630136986301
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>payment",
+      "cases": 128,
+      "share": 0.016,
+      "mean_hours": 228.88140625000005,
+      "breach_rate": 0.3671875
+    },
+    {
+      "variant": "quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>payment",
+      "cases": 102,
+      "share": 0.01275,
+      "mean_hours": 245.77960784313726,
+      "breach_rate": 0.39215686274509803
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>payment",
+      "cases": 31,
+      "share": 0.003875,
+      "mean_hours": 255.95548387096773,
+      "breach_rate": 0.45161290322580644
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>payment",
+      "cases": 26,
+      "share": 0.00325,
+      "mean_hours": 258.8761538461538,
+      "breach_rate": 0.5
+    },
+    {
+      "variant": "quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>payment",
+      "cases": 26,
+      "share": 0.00325,
+      "mean_hours": 249.1430769230769,
+      "breach_rate": 0.4230769230769231
+    },
+    {
+      "variant": "quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>invoice_rework>payment",
+      "cases": 12,
+      "share": 0.0015,
+      "mean_hours": 220.0683333333333,
+      "breach_rate": 0.3333333333333333
+    }
+  ]
+}

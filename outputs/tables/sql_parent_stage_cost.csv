@@ -1,0 +1,7 @@
+parent_stage,touches,touch_cost
+fulfilment,8000,336000.0
+credit_check,9568,248768.0
+invoice,9199,147184.0
+quote,8000,144000.0
+order_entry,8000,112000.0
+payment,8000,96000.0
