@@ -1,0 +1,11 @@
+variant,cases,share,mean_hours,breach_rate
+quote>credit_check>order_entry>fulfilment>invoice>payment,5895,0.736875,185.85513486005118,0.23189143341815097
+quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>payment,914,0.11425,202.2234792122536,0.2789934354485777
+quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>payment,692,0.0865,200.5446965317918,0.2745664739884393
+quote>credit_check>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>payment,146,0.01825,222.32061643835615,0.3698630136986301
+quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>payment,128,0.016,228.88140625000005,0.3671875
+quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>payment,102,0.01275,245.77960784313726,0.39215686274509803
+quote>credit_check>credit_check_rework>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>payment,31,0.003875,255.95548387096773,0.45161290322580644
+quote>credit_check>credit_check_rework>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>payment,26,0.00325,258.8761538461538,0.5
+quote>credit_check>credit_check_rework>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>payment,26,0.00325,249.1430769230769,0.4230769230769231
+quote>credit_check>order_entry>fulfilment>invoice>invoice_rework>invoice_rework>invoice_rework>payment,12,0.0015,220.0683333333333,0.3333333333333333
